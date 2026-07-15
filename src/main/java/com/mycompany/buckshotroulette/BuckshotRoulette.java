@@ -32,6 +32,15 @@ public class BuckshotRoulette {
 
         if (start == 1) {
             //Type the code of difficulty settings here...
+            System.out.println("Choose your difficulty: ");
+            int diffi = Integer.parseInt(scan.nextLine());
+            switch (diffi) {
+                case 1 ->
+                    
+            }
+            
+            
+            
             System.out.println("Please sign the waiver");
             String name = scan.nextLine();
             System.out.println("Hello " + name + ", let's begin the game!");
